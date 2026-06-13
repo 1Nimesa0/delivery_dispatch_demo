@@ -1,0 +1,231 @@
+﻿order_id,address,lat,lon
+1,"KFC, Ngõ 528 Đường Láng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0109485,105.8114367
+2,"Vikki Bank, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0127621,105.8204372
+3,"VCB,BIDV,ANZ,HSBC, Phố Thái Hà, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0096287,105.8239402
+4,"Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.012178,105.8121691
+5,"Phố Thái Hà, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0157073,105.8162045
+6,"Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0060317,105.82241
+7,"Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0130379,105.820126
+8,"Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0130327,105.8162507
+9,"Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0169486,105.8237779
+10,"Đường Láng, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0039155,105.818095
+11,"18, Phố Hồ Đắc Di, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.01301,105.8280078
+12,"Ngõ Liên Việt, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0140437,105.8275342
+13,"HSBC, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0091217,105.8238954
+14,"Ngõ 111 Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0119107,105.8120119
+15,"Ngõ 117 Phố Nguyễn Lương Bằng, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0158769,105.828466
+16,"VP Bank, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0129634,105.8202213
+17,"Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0048639,105.821918
+18,"Phố Nguyễn Lương Bằng, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0151308,105.8281982
+19,"VietinBank, Phố Tây Sơn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0135684,105.8272818
+20,"Saigon Bank, 176, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0130373,105.8201086
+21,"Saigonbank, Phố Hồ Đắc Di, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0134778,105.8272905
+22,"Techcombank, Ngõ 178 Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0133631,105.8199155
+23,"Phố Trung Liệt, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0101847,105.8187998
+24,"Ngõ 136 Phố Tây Sơn, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0122586,105.824554
+25,"Vietcombank, 110, Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0098901,105.8192087
+26,"Vietcombank, 89, Ngõ 89 Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0121211,105.8206969
+27,"Vietcombank, 102, Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0084981,105.8203182
+28,"BIDV, 45, Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0082136,105.820248
+29,"BIDV, 198B, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0099675,105.8244961
+30,"BIDV, 176, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0104205,105.8247768
+31,"BIDV, 69, Phố Trần Quang Diệu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0147088,105.824145
+32,"Highlands Coffee, 33, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0188481,105.8249754
+33,"Giant, 171, Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0110248,105.8114064
+34,"Cà Phê Grazio's, 36, Phố Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0128634,105.8176699
+35,"Nhà Hàng Bún Việt, 111, Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0117249,105.8119169
+36,"Trekking Coffee, Số 14 ngõ 66, Ngõ 120 Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.010401,105.8148684
+37,"Trường Mầm Non Magic Star, B11 dự án 181, Ngõ 181 Phố Nguyễn Lương Bằng, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0145449,105.8288002
+38,"Tungmobile.com, 15, Phố Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0132668,105.8185196
+39,"Ngách 95/4 Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0158958,105.8235739
+40,"Ngõ 31 Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0190747,105.8258183
+41,"Bestea House, Ngõ 100 Phố Tây Sơn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0129135,105.8254307
+42,"In Hồng Chính, Phố Nguyễn Lương Bằng, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.015882,105.8282207
+43,"KidsPlaza, Ngõ 218 Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0090586,105.8228875
+44,"KidsPlaza, Phố Thái Hà, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0108183,105.8223595
+45,"KidsPlaza, 20, Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0065773,105.821895
+46,"Phòng Trà Phố Nghèo, 24/19, Ngõ 19 Phố Trần Quang Diệu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0156993,105.8256523
+47,"Tiếng Trung Cầm Xu - cs2, Ngõ 131 Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0127227,105.818705
+48,"Cửa Hàng Bánh Mì Cười - Nam Đồng, 103, Phố Nam Đồng, Phường Đống Đa, Hà Nội, 11520, Việt Nam",21.0135702,105.8330632
+49,"#WhiteTshirt - Shop áo phông trắng trơn Authentic, Nhà A2 TT Thảm May ngõ 155, Ngách 9 Ngõ 178 Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0106075,105.823954
+50,"Cà Phê Moonlight, Ngõ 59 Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0171332,105.8271201
+51,"Chợ Sáng Trần Quang Diệu, Ngách 64/49 Phố Nguyễn Lương Bằng, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0170546,105.8270102
+52,"Siêu thị Minh Hoa, 12, Phố Đặng Tiến Đông, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.013239,105.822998
+53,"Trần Anh, Phố Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0138711,105.8185774
+54,"FPT Shop, Phố Hoàng Cầu, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.013861,105.8190878
+55,"KFC, 229, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0068776,105.8229047
+56,"Siêu thị Minh Hoa Thái Hà, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.013353,105.8197131
+57,"Siêu thị Hoàng Cầu, Phố Trần Quang Diệu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0176252,105.8258285
+58,"Nhà Hàng Chay Tuệ Giác, 15, Phố Trần Quang Diệu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016337,105.8250572
+59,"TTG Shop, 27, Phố Võ Văn Dũng, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0158306,105.8241194
+60,"Cơm Nấm Việt Hà Thành, Phố Ô Chợ Dừa, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0189669,105.8284746
+61,"Nhà Hàng Dim Sum Đại Hùng, Phố Ô Chợ Dừa, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0188856,105.8286661
+62,"Cộng Cà Phê, 94, Đường Láng, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0043211,105.8184802
+63,"Le Monde Steak, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0193167,105.8251792
+64,"Nhà Hàng Cà Phê Hub, Ngõ 84 Phố Trần Quang Diệu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0148346,105.8233229
+65,"Cửa Hàng Doner Kebab, 21, Phố Trung Liệt, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0121897,105.8213505
+66,"Nhà Hàng Good Sun, Ngõ 117 Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0126154,105.8203802
+67,"Cà Phê Aha, Ngõ 95 Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016165,105.8228777
+68,"Cube Beefsteak & Drinks, 20, Ngõ 211 Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.015498,105.8319741
+69,"WinMart+, 169, Phố Đặng Tiến Đông, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.013769,105.8222805
+70,"WinMart+, 16, Phố Võ Văn Dũng, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0159902,105.8236775
+71,"Nhà hàng Wen Xing HongKong, 175, Phố Thái Hà, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0160209,105.815518
+72,"Roma Pizza, 192, Ngõ 192 Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0139772,105.8159781
+73,"Cà Phê La Ka, 66, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0160294,105.8211463
+74,"Nhà Hàng Sio Sushi, 67, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016746,105.8239549
+75,"Cửa Hàng Thời Trang An Phước, 132, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.012036,105.8212431
+76,"Cửa Hàng Thời Trang An Phước, 128, Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.010774,105.811126
+77,"McDonald's, 1, Phố Thái Hà, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0093729,105.8236546
+78,"Ô mai Hồng Lam Thái Thịnh, 102C, Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0092019,105.8196354
+79,"Circle K, 186, Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0133359,105.8159117
+80,"Spa HB, 63, Ngõ Thái Hà, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0145467,105.8153735
+81,"Ngân hàng SCB, 214, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0137548,105.8191051
+82,"The Coffee House, 68A, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016055,105.821272
+83,"The Coffee House, 01, Ngõ 218 Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0090373,105.8237962
+84,"Techcombank, 101, Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0124166,105.8124688
+85,"Ngân hàng Vietinbank, 159, Phố Thái Hà, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0141329,105.8181851
+86,"BIDV, 25, Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0139039,105.8134452
+87,"Thuc Duong Tinh Tam, Ngõ 68 Phố Trần Quang Diệu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0148742,105.8234974
+88,"Mac One, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0162894,105.8222388
+89,"Bún Chả Sinh Từ, 10, Phố Hoàng Cầu, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.014312,105.8195072
+90,"MB, 165, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.014423,105.8334633
+91,"Bưu điện Đống Đa, 35, Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0071157,105.8211615
+92,"Vietcombank, 01, Phố Thái Hà, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0095218,105.8234009
+93,"Xưởng In Thun Việt - ThunVietJSC, Số nhà 20, Ngõ 120 Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0105485,105.8146871
+94,"16, Phố Hồ Đắc Di, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0130635,105.8283184
+95,"Wakanda Store, 132, Ngõ 120 Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0107422,105.814186
+96,"C'Land Tower, 156, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0139261,105.831593
+97,"Củi Restaurant, 3, Ngõ 31 Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0191661,105.8259313
+98,"Cà Phê KoPee, 31, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.019129,105.8251761
+99,"Time Coffee, 156, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0142507,105.8313879
+100,"Trạm Y tế phường Ngã Tư Sở, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0039199,105.8209508
+101,"Bưu cục Đặng Tiến Đông, 47, Phố Đặng Tiến Đông, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.011343,105.8244412
+102,"Trường Trung học cơ sở Tô Hiến Thành, Ngõ Giếng, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0182899,105.8274831
+103,"Coffee Cây, Phố Vĩnh Hồ, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.008167,105.8201771
+104,"Stay Coffee, Ngõ 198 Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0143604,105.8149793
+105,"Eva de Eva, 133, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0132138,105.8194049
+106,"Grand Vin de Bordeux, 125, Phố Thái Hà, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0129672,105.8198704
+107,"Youone Hotdog, 18, Phố Ô Chợ Dừa, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0191363,105.8282933
+108,"Phố Hồ Đắc Di, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0124492,105.8287076
+109,"MB CRM, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0143248,105.8336905
+110,"Đặc sản Bánh cuốn Cao Bằng, 112E3, Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0103866,105.8187857
+111,"TNGo - Ga Metro Láng, Đường Láng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0058843,105.8164572
+112,"TNGo - Ngã Tư Sở, Đường Láng, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0032128,105.8192332
+113,"TNGo - Gò Đống Đa, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0110721,105.8252667
+114,"Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0156411,105.8325
+115,"Trung tâm Phát thanh - Truyền hình Quân đội, 165, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0140682,105.8333768
+116,"Kính gọng Hàng Thùng, 163, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0142828,105.8337406
+117,"Phụ kiện điện thoại Rồng Vàng, 163, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0142262,105.8338023
+118,"VinFast, 183, Phố Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0089892,105.8150227
+119,"G.garage, 22, Phố Đông Các, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0182697,105.828924
+120,"Cha Tra Thai, 22, Phố Đông Các, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0182922,105.8288805
+121,"nana21, 162, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0135364,105.8316207
+122,"WinMart+, 210, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0127766,105.8323349
+123,"Nhà thuốc Anh Đức, 214, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0127084,105.8323841
+124,"Hair Salon Đàm Việt, 172, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0133537,105.8317871
+125,"Trung tâm Anh ngữ Ms Lan, 174, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0133012,105.831816
+126,"Quách Tuấn Hair Salon, 180, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0131944,105.8318998
+127,"Ngọc Thịnh, 196, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0129224,105.8321308
+128,"Green Spa, 194, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0129643,105.8321093
+129,"192, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0130136,105.8321012
+130,"Cine Cafe, 166, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0133633,105.8315728
+131,"Moon Cafe, 176, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0131788,105.8317593
+132,"Bro's Coffee, 180, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0131141,105.8318129
+133,"Cafe Kỳ Ngộ, 182, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.013063,105.8318708
+134,"Bánh mì Anh Tuấn, 212, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0127468,105.8323414
+135,"Tiếng Trung Anlaoshi, 190, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0130092,105.8320383
+136,"Deutsch Liebe, 186, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0130671,105.831986
+137,"Phố Đặng Văn Ngữ, Phường Kim Liên, Hà Nội, 11520, Việt Nam",21.0119356,105.8315956
+138,"Meez Jewelry, 209, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0155736,105.8324832
+139,"Goldkarat, 207, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0155335,105.8325056
+140,"Bún Cá Rô Đồng Hương Quỳnh, 201, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0154663,105.8326002
+141,"ADJ, 199, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0154377,105.8326335
+142,"VIP Massage Eva, 197, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0154076,105.8326649
+143,"Phở Thìn Béo, 195, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.015372,105.83269
+144,"Klever Fruit, 193, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0153429,105.8327213
+145,"Caraluna, 191, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0153065,105.8327515
+146,"Chuyển phát nhanh Văn Minh, 189, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0152833,105.8327861
+147,"Bếp NK, 187, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0152582,105.8328222
+148,"JBL, 185, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0152217,105.8328445
+149,"Rau Má Tươi, 183, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0151928,105.8328757
+150,"Bún Sườn Chua 63, 181, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0151648,105.8329047
+151,"VIP Dentist, 179, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0151296,105.8329247
+152,"Hanvico, 177, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0151026,105.8329606
+153,"Ace Watch, 175, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0150727,105.8329864
+154,"Doll Eyes, 173, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0150417,105.8330136
+155,"KT Atlantic, 171, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.015013,105.8330427
+156,"An Nhiên, 169, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0149805,105.8330808
+157,"Tuyết Lê, 167, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0149431,105.8331219
+158,"2, Ngách 108 Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0154429,105.8312828
+159,"Ngách 111 Ngõ Xã Đàn 2, Khu tập thể Học viện Kỹ thuật Quân sự, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0160016,105.8317696
+160,"Shop 2Anh, 106, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0155855,105.8311303
+161,"Seedlink, 129, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0151474,105.8317812
+162,"Nha khoa Thu Hương, 135, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0149611,105.8317062
+163,"137, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0149339,105.8316637
+164,"Phong Thanh, 159, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0145916,105.8313795
+165,"TH Education, 173, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0144095,105.8315908
+166,"Nha khoa Medita, 6, Phố Nam Đồng, Phường Đống Đa, Hà Nội, 11520, Việt Nam",21.0141402,105.8337352
+167,"Tóc Đẹp, 127, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0152169,105.8317221
+168,"Nhà thuốc Hằng Anh, 125, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0153155,105.8316307
+169,"103, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0158424,105.8310007
+170,"Eikoh Vietnam, 26, Ngõ 211 Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0154352,105.8318446
+171,"Goofoo Gelato, 219, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016276,105.8317112
+172,"Nguyễn Sơn Bakery, 223, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0163375,105.8316387
+173,"Chè Bát Phố Cổ, 225, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0163655,105.8316011
+174,"Susu Bánh Bao Thượng Hải, 227, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016386,105.8315838
+175,"iStorevn, 229, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0163998,105.8315608
+176,"Múc Mobile Store, 231, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0164224,105.8315394
+177,"King of Fruits, 235, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0164611,105.8314881
+178,"Tuấn Vinh, 237, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0164851,105.8314618
+179,"Lapari Beauty Center, 239, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0165172,105.8314302
+180,"Vicky Q Beauty Salon, 241, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0165483,105.8314006
+181,"VPBank, 89, Phố Láng Hạ, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.01615,105.8151755
+182,"Kaylin Clothing, 17, Ngõ 211 Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0156643,105.8320814
+183,"97, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0160608,105.8307903
+184,"H-Mart, 95, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0161018,105.8307629
+185,"TNGo - Hồ Xã Đàn, Phố Đặng Văn Ngữ, Phường Kim Liên, Hà Nội, 11520, Việt Nam",21.0119269,105.8316587
+186,"WinMart+, 158, Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0124381,105.8170374
+187,"Đường Nguyễn Trãi, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0028316,105.819313
+188,"Scent Stories, 187, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0142102,105.8318261
+189,"TNGo - Đối diện 458 đường Láng, Đường xe đạp sông Tô Lịch, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0094899,105.8129576
+190,"Co:coffee, 208, Ngõ Xã Đàn 2, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.012747,105.8322087
+191,"Công an phường Láng, 109, Phố Láng Hạ, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0125432,105.8125853
+192,"ABBank, 64, Phố Nguyễn Lương Bằng, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0174193,105.8290359
+193,"Bệnh viện thú y Solpet, 213, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0161237,105.8318572
+194,"Hoàng Hà Mobile, 205, Phố Xã Đàn, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.015505,105.8325296
+195,"Bệnh viện đa khoa Nông nghiệp 2, Ngõ 183 Phố Đặng Tiến Đông, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0135889,105.8209988
+196,"WinMart, Phố Nguyễn Văn Tuyết, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0077764,105.821519
+197,"Phở bò, Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0117973,105.8174393
+198,"ACB CRM, 85, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0161528,105.8232026
+199,"FujiMart, 324, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0055645,105.8219659
+200,"SeABank, 324, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0054569,105.8220842
+201,"Highlands Coffee, Phố Trần Hữu Tước, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0174878,105.8294713
+202,"Trường Trung học phổ thông Anhxtanh Hà Nội, 290, Ngõ 278 Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0073837,105.8228789
+203,"Quán Nhau Tu Do, 75, Phố Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0114172,105.8170179
+204,"MB CRM, Ngõ 163 Phố Thái Hà, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0145925,105.8175719
+205,"Ăn Vặt Mẹ Sữa, 139, Phố Nguyễn Văn Tuyết, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0106904,105.819097
+206,"Hub de Tana, 47, Ngõ Thái Hà, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0149914,105.8154569
+207,"Notes Perfume, 16, Ngõ Thịnh Quang, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0042628,105.8204557
+208,"VPBank CDM, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0161489,105.8227636
+209,"Techcombank CDM, Ngõ 73 Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0165888,105.8238503
+210,"VPBank CDM, Phố Tây Sơn, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0069082,105.8229067
+211,"VPBank CDM, 89, Phố Láng Hạ, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0161506,105.815209
+212,"VPBank NEO Express, 89, Phố Láng Hạ, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016148,105.8152155
+213,"TPBank, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.016188,105.8229618
+214,"TPBank LiveBank 24/7, Phố Thái Thịnh, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0073969,105.8209065
+215,"Ngân Hàng Techcombank, Ngõ 181 Phố Nguyễn Lương Bằng, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0147145,105.8282067
+216,"Cửa hàng Hi Beauty, Ngõ 38 Phố Yên Lãng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0131849,105.8172181
+217,"Đình Thịnh Quang, Ngõ Thịnh Quang, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0081302,105.8177787
+218,"Đảng ủy - HĐND - UBND phường Đống Đa, 59, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0175184,105.8250301
+219,"Đảng ủy - UBND phường Ô Chợ Dừa, 61, Phố Hoàng Cầu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0171684,105.8248754
+220,"Cửa hàng Xe máy điện VinFast Huy Hiệu 1, 85, Phố Ô Chợ Dừa, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0198285,105.8269766
+221,"Xưởng dịch vụ Xe máy điện VinFast Huy Hiệu 3, 1H, Phố Trần Quang Diệu, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0170839,105.8254862
+222,"Xưởng dịch vụ Xe máy điện VinFast Huy Hiệu 4, 116, Phố Đông Các, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0196777,105.8268468
+223,"Cafe Phương Việt, Phố Đặng Văn Ngữ, Phường Kim Liên, Hà Nội, 11520, Việt Nam",21.0126555,105.8323499
+224,"TH true mart, Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0102843,105.8184537
+225,"Vinamilk, Phố Thái Thịnh, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0107721,105.8180491
+226,"Nha Khoa Diamond Elite, 200, Phố Nguyễn Lương Bằng, Xã Đàn, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0147551,105.8275737
+227,"SEN 1992, Ngách 113/26 Phố Vĩnh Hồ, Thái Hà Ấp, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0078853,105.8190794
+228,"Tủ đổi pin VinFast, Phố Ô Chợ Dừa, Nam Đồng, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0198407,105.8269839
+229,"Tủ đổi pin VinFast, Đường Láng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0081499,105.814719
+230,"Đường Láng, Thịnh Quang, Phường Đống Đa, Hà Nội, 11527, Việt Nam",21.0103002,105.8121918

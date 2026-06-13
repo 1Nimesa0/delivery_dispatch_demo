@@ -1,0 +1,1 @@
+{"sessionId": "89f18b", "hypothesisId": "STALE_OSRM", "location": "app.py:bootstrap", "message": "osrm module before travel_time import", "data": {"has_osrm_trip_before_reload": true, "has_osrm_trip_after_reload": true}, "timestamp": 1781194165685, "runId": "import-fix-v2"}
